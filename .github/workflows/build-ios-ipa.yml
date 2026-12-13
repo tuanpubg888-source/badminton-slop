@@ -15,16 +15,18 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install dependencies and build web bundle
         run: |
-          npm ci || npm install
+          npm install
           npm run build
           npx cap sync ios
 
       - name: Install CocoaPods dependencies
         working-directory: ios/App
+        env:
+          COCOAPODS_DISABLE_STATS: true
         run: pod install
 
       - name: Build unsigned arm64 iOS App (iPhone XS Max compatible)
@@ -36,20 +38,20 @@ jobs:
             -configuration Release \
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
             IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             ARCHS=arm64 \
             ONLY_ACTIVE_ARCH=NO \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
-            BUILD_DIR=build \
             clean build
 
       - name: Package unsigned IPA
         working-directory: ios/App
         run: |
           mkdir -p Payload
-          cp -R build/Release-iphoneos/App.app Payload/App.app
+          cp -R build/Build/Products/Release-iphoneos/App.app Payload/App.app
           zip -r -9 ShuttleTrack-iOS-XS-Max.ipa Payload
           ls -lh ShuttleTrack-iOS-XS-Max.ipa
 
