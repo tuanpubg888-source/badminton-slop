@@ -2,25 +2,25 @@
   "name": "ShuttleTrack — Badminton Rally Vision",
   "short_name": "ShuttleTrack",
   "description": "Theo dõi rally cầu lông thời gian thực: chạm cầu, tốc độ cầu, tỉ số, quét vạch sân, nhận diện VĐV đơn/đôi và mini-map 2D.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0F1115",
   "theme_color": "#0F1115",
   "icons": [
     {
-      "src": "/icon-180.png",
+      "src": "./icon-180.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }

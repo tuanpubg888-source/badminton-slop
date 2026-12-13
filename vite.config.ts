@@ -5,6 +5,7 @@ import basicSsl from '@vitejs/plugin-basic-ssl';
 export default defineConfig(({ mode }) => {
   const useHttps = mode === 'https';
   return {
+    base: './',
     plugins: useHttps ? [react(), basicSsl()] : [react()],
     server: {
       host: true,

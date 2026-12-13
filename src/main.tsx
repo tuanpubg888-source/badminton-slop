@@ -6,7 +6,7 @@ import './styles/app.css';
 // Register offline PWA service worker when running over HTTPS or localhost
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {
       // Service worker registration is optional
     });
   });
