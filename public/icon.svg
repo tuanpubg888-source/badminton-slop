@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F1115"/>
+  <!-- Minimalist badminton court frame -->
+  <rect x="128" y="88" width="256" height="336" rx="12" fill="none" stroke="#F4F6F8" stroke-opacity="0.88" stroke-width="10"/>
+  <line x1="156" y1="88" x2="156" y2="424" stroke="#5EC29E" stroke-width="6"/>
+  <line x1="356" y1="88" x2="356" y2="424" stroke="#5EC29E" stroke-width="6"/>
+  <line x1="128" y1="256" x2="384" y2="256" stroke="#F4F6F8" stroke-opacity="0.55" stroke-width="8" stroke-dasharray="14 10"/>
+  <!-- Subtle shuttle arc + dot -->
+  <path d="M 184 344 Q 256 196 322 154" fill="none" stroke="#F4F6F8" stroke-opacity="0.45" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="322" cy="154" r="14" fill="#F4F6F8"/>
+  <circle cx="184" cy="344" r="10" fill="#5EC29E"/>
+</svg>
